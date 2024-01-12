@@ -368,3 +368,4 @@
 - 2026-12-19: Add input validation for habit names
 - 2026-12-22: Update storage serialization for notes field
 - 2026-12-22: Add unit tests for date range helper
+- 2024-01-12: Add initial habit schema notes

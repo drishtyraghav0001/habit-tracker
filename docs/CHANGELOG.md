@@ -370,3 +370,4 @@
 - 2026-12-22: Add unit tests for date range helper
 - 2024-01-12: Add initial habit schema notes
 - 2024-01-13: Sketch CLI command structure
+- 2024-01-14: Add basic date parsing helper

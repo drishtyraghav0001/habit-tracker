@@ -376,3 +376,4 @@
 - 2024-03-14: Write small test for streak counter
 - 2024-03-31: Fix edge case on empty habit list
 - 2024-03-31: Update project notes in changelog
+- 2024-04-02: Add helper for weekly summary calculation

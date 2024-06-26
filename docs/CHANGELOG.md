@@ -384,3 +384,4 @@
 - 2024-05-28: Refine date formatting for console output
 - 2024-06-14: Add unit test for archive flag
 - 2024-06-22: Fix sorting order for tied streaks
+- 2024-06-26: Add helper to export summary lines

@@ -387,3 +387,4 @@
 - 2024-06-26: Add helper to export summary lines
 - 2024-07-01: Update docs with sample usage
 - 2024-07-21: Refactor helper functions for readability
+- 2024-07-21: Handle missing log entries gracefully

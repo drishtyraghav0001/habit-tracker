@@ -394,3 +394,4 @@
 - 2024-08-19: Implement simple habit list printout
 - 2024-08-28: Add completion toggle helper
 - 2024-08-28: Write small test for streak counter
+- 2024-09-05: Fix edge case on empty habit list

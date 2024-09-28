@@ -398,3 +398,4 @@
 - 2024-09-13: Update project notes in changelog
 - 2024-09-14: Add helper for weekly summary calculation
 - 2024-09-23: Clean up formatting in storage helper
+- 2024-09-28: Add validation for duplicate habit titles

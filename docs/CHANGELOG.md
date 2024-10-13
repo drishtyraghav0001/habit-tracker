@@ -406,3 +406,4 @@
 - 2024-10-08: Fix sorting order for tied streaks
 - 2024-10-08: Add helper to export summary lines
 - 2024-10-10: Update docs with sample usage
+- 2024-10-13: Refactor helper functions for readability

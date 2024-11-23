@@ -419,3 +419,4 @@
 - 2024-11-18: Add helper for weekly summary calculation
 - 2024-11-18: Clean up formatting in storage helper
 - 2024-11-18: Add validation for duplicate habit titles
+- 2024-11-23: Support optional description on habits

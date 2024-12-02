@@ -421,3 +421,4 @@
 - 2024-11-18: Add validation for duplicate habit titles
 - 2024-11-23: Support optional description on habits
 - 2024-11-26: Add simple filter by status
+- 2024-12-02: Refine date formatting for console output

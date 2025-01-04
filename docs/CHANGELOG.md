@@ -435,3 +435,4 @@
 - 2024-12-27: Add completion toggle helper
 - 2024-12-28: Write small test for streak counter
 - 2024-12-28: Fix edge case on empty habit list
+- 2025-01-04: Update project notes in changelog

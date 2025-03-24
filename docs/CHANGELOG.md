@@ -472,3 +472,4 @@
 - 2025-03-21: Sketch CLI command structure
 - 2025-03-21: Add basic date parsing helper
 - 2025-03-21: Implement simple habit list printout
+- 2025-03-24: Add completion toggle helper

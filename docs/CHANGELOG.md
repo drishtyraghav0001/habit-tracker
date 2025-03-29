@@ -477,3 +477,4 @@
 - 2025-03-25: Fix edge case on empty habit list
 - 2025-03-25: Update project notes in changelog
 - 2025-03-26: Add helper for weekly summary calculation
+- 2025-03-29: Clean up formatting in storage helper

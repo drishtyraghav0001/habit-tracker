@@ -480,3 +480,4 @@
 - 2025-03-29: Clean up formatting in storage helper
 - 2025-03-29: Add validation for duplicate habit titles
 - 2025-03-29: Support optional description on habits
+- 2025-03-31: Add simple filter by status

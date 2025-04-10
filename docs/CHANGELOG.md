@@ -483,3 +483,4 @@
 - 2025-03-31: Add simple filter by status
 - 2025-04-10: Refine date formatting for console output
 - 2025-04-10: Add unit test for archive flag
+- 2025-04-10: Fix sorting order for tied streaks

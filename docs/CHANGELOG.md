@@ -484,3 +484,4 @@
 - 2025-04-10: Refine date formatting for console output
 - 2025-04-10: Add unit test for archive flag
 - 2025-04-10: Fix sorting order for tied streaks
+- 2025-04-18: Add helper to export summary lines

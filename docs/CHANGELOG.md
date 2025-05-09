@@ -493,3 +493,4 @@
 - 2025-05-02: Add basic date parsing helper
 - 2025-05-09: Implement simple habit list printout
 - 2025-05-09: Add completion toggle helper
+- 2025-05-09: Write small test for streak counter

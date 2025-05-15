@@ -495,3 +495,4 @@
 - 2025-05-09: Add completion toggle helper
 - 2025-05-09: Write small test for streak counter
 - 2025-05-15: Fix edge case on empty habit list
+- 2025-05-15: Update project notes in changelog

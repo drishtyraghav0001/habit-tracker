@@ -501,3 +501,4 @@
 - 2025-05-27: Add validation for duplicate habit titles
 - 2025-05-27: Support optional description on habits
 - 2025-05-28: Add simple filter by status
+- 2025-05-29: Refine date formatting for console output

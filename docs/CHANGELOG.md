@@ -503,3 +503,4 @@
 - 2025-05-28: Add simple filter by status
 - 2025-05-29: Refine date formatting for console output
 - 2025-05-31: Add unit test for archive flag
+- 2025-05-31: Fix sorting order for tied streaks

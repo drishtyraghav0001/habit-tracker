@@ -506,3 +506,4 @@
 - 2025-05-31: Fix sorting order for tied streaks
 - 2025-05-31: Add helper to export summary lines
 - 2025-06-05: Update docs with sample usage
+- 2025-06-05: Refactor helper functions for readability

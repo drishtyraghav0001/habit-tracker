@@ -509,3 +509,4 @@
 - 2025-06-05: Refactor helper functions for readability
 - 2025-06-06: Handle missing log entries gracefully
 - 2025-06-06: Add initial habit schema notes
+- 2025-06-06: Sketch CLI command structure

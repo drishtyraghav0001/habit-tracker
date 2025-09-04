@@ -550,3 +550,4 @@
 - 2025-08-21: Handle missing log entries gracefully
 - 2025-08-30: Add initial habit schema notes
 - 2025-09-04: Sketch CLI command structure
+- 2025-09-04: Add basic date parsing helper

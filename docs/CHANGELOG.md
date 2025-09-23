@@ -558,3 +558,4 @@
 - 2025-09-15: Update project notes in changelog
 - 2025-09-23: Add helper for weekly summary calculation
 - 2025-09-23: Clean up formatting in storage helper
+- 2025-09-23: Add validation for duplicate habit titles

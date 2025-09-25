@@ -562,3 +562,4 @@
 - 2025-09-24: Support optional description on habits
 - 2025-09-24: Add simple filter by status
 - 2025-09-25: Refine date formatting for console output
+- 2025-09-25: Add unit test for archive flag

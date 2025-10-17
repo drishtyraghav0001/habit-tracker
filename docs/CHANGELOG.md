@@ -568,3 +568,4 @@
 - 2025-10-05: Update docs with sample usage
 - 2025-10-11: Refactor helper functions for readability
 - 2025-10-17: Handle missing log entries gracefully
+- 2025-10-17: Add initial habit schema notes

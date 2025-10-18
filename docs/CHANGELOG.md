@@ -571,3 +571,4 @@
 - 2025-10-17: Add initial habit schema notes
 - 2025-10-17: Sketch CLI command structure
 - 2025-10-18: Add basic date parsing helper
+- 2025-10-18: Implement simple habit list printout

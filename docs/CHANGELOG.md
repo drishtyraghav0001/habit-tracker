@@ -579,3 +579,4 @@
 - 2025-10-27: Add helper for weekly summary calculation
 - 2025-10-28: Clean up formatting in storage helper
 - 2025-10-28: Add validation for duplicate habit titles
+- 2025-10-28: Support optional description on habits

@@ -585,3 +585,4 @@
 - 2025-11-11: Add unit test for archive flag
 - 2025-11-12: Fix sorting order for tied streaks
 - 2025-11-13: Add helper to export summary lines
+- 2025-11-13: Update docs with sample usage

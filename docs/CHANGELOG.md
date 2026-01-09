@@ -114,3 +114,4 @@
 - 2026-12-24: Add archive and unarchive support for habits (Dec 24)
 - 2026-01-08: Refine streak calculation edge cases
 - 2026-01-09: Add weekly progress summary helper
+- 2026-01-09: Improve CLI output alignment and colors

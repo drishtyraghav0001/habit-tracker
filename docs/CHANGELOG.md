@@ -139,3 +139,4 @@
 - 2026-02-09: Document local development workflow in docs
 - 2026-02-09: Refine streak calculation edge cases
 - 2026-02-10: Add weekly progress summary helper
+- 2026-02-12: Improve CLI output alignment and colors

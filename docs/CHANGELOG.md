@@ -166,3 +166,4 @@
 - 2026-03-23: Add weekly progress summary helper
 - 2026-03-23: Improve CLI output alignment and colors
 - 2026-03-31: Add input validation for habit names
+- 2026-04-02: Update storage serialization for notes field

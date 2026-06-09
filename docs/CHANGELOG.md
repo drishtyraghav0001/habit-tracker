@@ -188,3 +188,4 @@
 - 2026-06-05: Add helper to compute rolling 7-day average
 - 2026-06-05: Document local development workflow in docs
 - 2026-06-05: Refine streak calculation edge cases
+- 2026-06-09: Add weekly progress summary helper

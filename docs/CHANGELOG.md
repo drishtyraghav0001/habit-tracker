@@ -5,3 +5,4 @@
 - 2026-07-05: Add Habit data model and validation helpers
 - 2026-07-06: Implement JSON storage loader and saver
 - 2026-07-10: Add CLI command to create new habits
+- 2026-07-11: Add CLI command to log daily completions

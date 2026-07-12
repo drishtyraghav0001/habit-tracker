@@ -212,3 +212,4 @@
 - 2026-07-09: Polish empty state styling in web view
 - 2026-07-09: Add helper to compute rolling 7-day average
 - 2026-07-10: Document local development workflow in docs
+- 2026-07-12: Refine streak calculation edge cases

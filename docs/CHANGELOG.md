@@ -12,3 +12,4 @@
 - 2026-07-14: Add unit tests for streak calculation
 - 2026-07-15: Fix off-by-one bug when crossing month boundary
 - 2026-07-17: Add archive and unarchive support for habits
+- 2026-07-17: Support custom target frequency per week

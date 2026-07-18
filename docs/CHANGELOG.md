@@ -14,3 +14,4 @@
 - 2026-07-17: Add archive and unarchive support for habits
 - 2026-07-17: Support custom target frequency per week
 - 2026-07-18: Add category tags for grouping habits
+- 2026-07-18: Filter habit list by category tag

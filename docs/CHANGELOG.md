@@ -16,3 +16,4 @@
 - 2026-07-18: Add category tags for grouping habits
 - 2026-07-18: Filter habit list by category tag
 - 2026-07-19: Add basic HTML layout for web dashboard
+- 2026-07-19: Style habit cards and completion grid

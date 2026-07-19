@@ -15,3 +15,4 @@
 - 2026-07-17: Support custom target frequency per week
 - 2026-07-18: Add category tags for grouping habits
 - 2026-07-18: Filter habit list by category tag
+- 2026-07-19: Add basic HTML layout for web dashboard

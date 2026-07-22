@@ -18,3 +18,4 @@
 - 2026-07-19: Add basic HTML layout for web dashboard
 - 2026-07-19: Style habit cards and completion grid
 - 2026-07-22: Wire localStorage persistence for web view
+- 2026-07-22: Add toggle interaction for daily habit cells

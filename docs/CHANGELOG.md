@@ -19,3 +19,4 @@
 - 2026-07-19: Style habit cards and completion grid
 - 2026-07-22: Wire localStorage persistence for web view
 - 2026-07-22: Add toggle interaction for daily habit cells
+- 2026-07-22: Display 30-day completion rate per habit

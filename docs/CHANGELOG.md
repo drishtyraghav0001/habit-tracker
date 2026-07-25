@@ -24,3 +24,4 @@
 - 2026-07-24: Fix mobile spacing on habit summary header
 - 2026-07-25: Add CSV export for completion logs
 - 2026-07-25: Validate date format on CLI log input
+- 2026-07-25: Add helper to import habits from JSON backup

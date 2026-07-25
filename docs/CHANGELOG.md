@@ -22,3 +22,4 @@
 - 2026-07-22: Display 30-day completion rate per habit
 - 2026-07-23: Add dark mode toggle and CSS variables
 - 2026-07-24: Fix mobile spacing on habit summary header
+- 2026-07-25: Add CSV export for completion logs

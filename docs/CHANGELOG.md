@@ -25,3 +25,4 @@
 - 2026-07-25: Add CSV export for completion logs
 - 2026-07-25: Validate date format on CLI log input
 - 2026-07-25: Add helper to import habits from JSON backup
+- 2026-07-26: Refactor storage layer to avoid partial writes

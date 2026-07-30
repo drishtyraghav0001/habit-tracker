@@ -219,3 +219,4 @@
 - 2026-07-19: Update storage serialization for notes field
 - 2026-07-26: Add unit tests for date range helper
 - 2026-07-28: Clean up duplicate habit check logic
+- 2026-07-30: Adjust dashboard grid spacing on narrow viewports

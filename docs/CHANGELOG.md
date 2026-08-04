@@ -34,3 +34,4 @@
 - 2026-08-03: Render monthly heatmap view in web UI
 - 2026-08-04: Add sort options by streak or name
 - 2026-08-04: Clean up unused CSS rules and comments
+- 2026-08-04: Add CLI flag to show only pending habits today

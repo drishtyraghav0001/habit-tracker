@@ -32,3 +32,4 @@
 - 2026-07-30: Fix timezone handling for midnight check-ins
 - 2026-08-01: Add notes field for optional daily reflections
 - 2026-08-03: Render monthly heatmap view in web UI
+- 2026-08-04: Add sort options by streak or name

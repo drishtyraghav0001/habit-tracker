@@ -225,3 +225,4 @@
 - 2026-08-02: Fix edge case when logging yesterday's habit
 - 2026-08-02: Add JSON backup export command
 - 2026-08-03: Improve error message on malformed config file
+- 2026-08-07: Add completion percentage helper for monthly view

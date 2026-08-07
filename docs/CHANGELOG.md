@@ -38,3 +38,4 @@
 - 2026-08-05: Handle missing data file gracefully on first run
 - 2026-08-07: Add tests for CSV export formatting
 - 2026-08-07: Update README with CLI examples and screenshots note
+- 2026-08-07: Add simple reminder schedule metadata to model

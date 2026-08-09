@@ -40,3 +40,4 @@
 - 2026-08-07: Update README with CLI examples and screenshots note
 - 2026-08-07: Add simple reminder schedule metadata to model
 - 2026-08-07: Fix streak reset when skipping two consecutive days
+- 2026-08-09: Extract date range utilities into separate module

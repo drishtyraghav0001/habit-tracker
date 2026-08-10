@@ -43,3 +43,4 @@
 - 2026-08-09: Extract date range utilities into separate module
 - 2026-08-09: Add color palette presets for habit badges
 - 2026-08-10: Support editing habit title without losing history
+- 2026-08-10: Add confirmation prompt before deleting a habit

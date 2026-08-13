@@ -229,3 +229,4 @@
 - 2026-08-08: Refactor CLI argument parsing into subcommands
 - 2026-08-10: Add keyboard navigation hints in web dashboard
 - 2026-08-13: Update README with troubleshooting section
+- 2026-08-13: Add tests for empty log file initialization

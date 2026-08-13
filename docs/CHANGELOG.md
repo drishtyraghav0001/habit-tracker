@@ -230,3 +230,4 @@
 - 2026-08-10: Add keyboard navigation hints in web dashboard
 - 2026-08-13: Update README with troubleshooting section
 - 2026-08-13: Add tests for empty log file initialization
+- 2026-08-13: Optimize habit sorting by longest streak

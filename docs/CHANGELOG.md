@@ -232,3 +232,4 @@
 - 2026-08-13: Add tests for empty log file initialization
 - 2026-08-13: Optimize habit sorting by longest streak
 - 2026-08-14: Add tag color mapping for common categories
+- 2026-08-14: Fix date parsing for single-digit month inputs

@@ -234,3 +234,4 @@
 - 2026-08-14: Add tag color mapping for common categories
 - 2026-08-14: Fix date parsing for single-digit month inputs
 - 2026-08-15: Add dry-run option for bulk import script
+- 2026-08-16: Polish empty state styling in web view

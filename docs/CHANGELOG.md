@@ -46,3 +46,4 @@
 - 2026-08-10: Add confirmation prompt before deleting a habit
 - 2026-08-10: Optimize heatmap rendering for large log sets
 - 2026-08-19: Document JSON schema format for exported backups
+- 2026-08-20: Add tests for archive and restore flow

@@ -243,3 +243,4 @@
 - 2026-08-21: Add input validation for habit names
 - 2026-08-21: Update storage serialization for notes field
 - 2026-08-22: Add unit tests for date range helper
+- 2026-08-22: Clean up duplicate habit check logic

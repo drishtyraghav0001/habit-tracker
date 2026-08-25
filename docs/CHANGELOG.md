@@ -47,3 +47,4 @@
 - 2026-08-10: Optimize heatmap rendering for large log sets
 - 2026-08-19: Document JSON schema format for exported backups
 - 2026-08-20: Add tests for archive and restore flow
+- 2026-08-25: Fix sorting tie-breaker when streaks are equal

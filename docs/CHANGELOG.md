@@ -246,3 +246,4 @@
 - 2026-08-22: Clean up duplicate habit check logic
 - 2026-08-25: Adjust dashboard grid spacing on narrow viewports
 - 2026-08-25: Add filter for active vs archived habits
+- 2026-08-26: Support custom start of week setting

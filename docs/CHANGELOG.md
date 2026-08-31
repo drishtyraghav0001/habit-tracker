@@ -49,3 +49,4 @@
 - 2026-08-20: Add tests for archive and restore flow
 - 2026-08-25: Fix sorting tie-breaker when streaks are equal
 - 2026-08-25: Polish progress bar transitions in dashboard
+- 2026-08-31: Add summary stats for best day of the week

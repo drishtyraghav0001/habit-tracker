@@ -54,3 +54,4 @@
 - 2026-09-05: Add README with setup and usage notes (Sep 05)
 - 2026-09-06: Add Habit data model and validation helpers (Sep 06)
 - 2026-09-06: Implement JSON storage loader and saver (Sep 06)
+- 2026-09-06: Add CLI command to create new habits (Sep 06)

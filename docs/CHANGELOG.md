@@ -59,3 +59,4 @@
 - 2026-09-07: Implement current and longest streak calculation (Sep 07)
 - 2026-09-07: Add weekly summary table formatter (Sep 07)
 - 2026-09-07: Handle duplicate check-in for the same date (Sep 07)
+- 2026-09-09: Add unit tests for streak calculation (Sep 09)

@@ -63,3 +63,4 @@
 - 2026-09-09: Fix off-by-one bug when crossing month boundary (Sep 09)
 - 2026-09-09: Add archive and unarchive support for habits (Sep 09)
 - 2026-09-10: Support custom target frequency per week (Sep 10)
+- 2026-09-13: Add category tags for grouping habits (Sep 13)

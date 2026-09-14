@@ -67,3 +67,4 @@
 - 2026-09-13: Filter habit list by category tag (Sep 13)
 - 2026-09-14: Add basic HTML layout for web dashboard (Sep 14)
 - 2026-09-14: Style habit cards and completion grid (Sep 14)
+- 2026-09-14: Wire localStorage persistence for web view (Sep 14)

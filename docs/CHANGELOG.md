@@ -260,3 +260,4 @@
 - 2026-09-10: Fix date parsing for single-digit month inputs
 - 2026-09-15: Add dry-run option for bulk import script
 - 2026-09-15: Polish empty state styling in web view
+- 2026-09-15: Add helper to compute rolling 7-day average

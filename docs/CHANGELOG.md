@@ -261,3 +261,4 @@
 - 2026-09-15: Add dry-run option for bulk import script
 - 2026-09-15: Polish empty state styling in web view
 - 2026-09-15: Add helper to compute rolling 7-day average
+- 2026-09-17: Document local development workflow in docs

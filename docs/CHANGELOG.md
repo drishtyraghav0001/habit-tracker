@@ -265,3 +265,4 @@
 - 2026-09-20: Refine streak calculation edge cases
 - 2026-09-20: Add weekly progress summary helper
 - 2026-09-20: Improve CLI output alignment and colors
+- 2026-09-21: Add input validation for habit names

@@ -70,3 +70,4 @@
 - 2026-09-14: Wire localStorage persistence for web view (Sep 14)
 - 2026-09-22: Add toggle interaction for daily habit cells (Sep 22)
 - 2026-09-22: Display 30-day completion rate per habit (Sep 22)
+- 2026-09-23: Add dark mode toggle and CSS variables (Sep 23)

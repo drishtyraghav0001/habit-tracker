@@ -71,3 +71,4 @@
 - 2026-09-22: Add toggle interaction for daily habit cells (Sep 22)
 - 2026-09-22: Display 30-day completion rate per habit (Sep 22)
 - 2026-09-23: Add dark mode toggle and CSS variables (Sep 23)
+- 2026-09-25: Fix mobile spacing on habit summary header (Sep 25)

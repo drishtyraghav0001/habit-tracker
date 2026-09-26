@@ -76,3 +76,4 @@
 - 2026-09-26: Validate date format on CLI log input (Sep 26)
 - 2026-09-26: Add helper to import habits from JSON backup (Sep 26)
 - 2026-09-26: Refactor storage layer to avoid partial writes (Sep 26)
+- 2026-09-26: Add tests for weekly frequency targets (Sep 26)

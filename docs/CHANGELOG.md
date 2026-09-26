@@ -73,3 +73,4 @@
 - 2026-09-23: Add dark mode toggle and CSS variables (Sep 23)
 - 2026-09-25: Fix mobile spacing on habit summary header (Sep 25)
 - 2026-09-25: Add CSV export for completion logs (Sep 25)
+- 2026-09-26: Validate date format on CLI log input (Sep 26)

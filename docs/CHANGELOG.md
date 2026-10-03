@@ -274,3 +274,4 @@
 - 2026-09-28: Support custom start of week setting
 - 2026-09-28: Fix edge case when logging yesterday's habit
 - 2026-09-29: Add JSON backup export command
+- 2026-10-03: Improve error message on malformed config file

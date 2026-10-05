@@ -79,3 +79,4 @@
 - 2026-09-26: Add tests for weekly frequency targets (Sep 26)
 - 2026-09-29: Improve empty state copy when no habits exist (Sep 29)
 - 2026-09-29: Add keyboard shortcut to quick-log top habit (Sep 29)
+- 2026-10-05: Fix timezone handling for midnight check-ins (Oct 05)

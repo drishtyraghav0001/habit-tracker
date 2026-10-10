@@ -283,3 +283,4 @@
 - 2026-10-07: Optimize habit sorting by longest streak
 - 2026-10-07: Add tag color mapping for common categories
 - 2026-10-09: Fix date parsing for single-digit month inputs
+- 2026-10-10: Add dry-run option for bulk import script

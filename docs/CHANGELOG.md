@@ -81,3 +81,4 @@
 - 2026-09-29: Add keyboard shortcut to quick-log top habit (Sep 29)
 - 2026-10-05: Fix timezone handling for midnight check-ins (Oct 05)
 - 2026-10-09: Add notes field for optional daily reflections (Oct 09)
+- 2026-10-12: Render monthly heatmap view in web UI (Oct 12)

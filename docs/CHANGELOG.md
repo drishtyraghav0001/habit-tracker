@@ -298,3 +298,4 @@
 - 2026-10-22: Add filter for active vs archived habits
 - 2026-10-22: Support custom start of week setting
 - 2026-10-22: Fix edge case when logging yesterday's habit
+- 2026-10-24: Add JSON backup export command

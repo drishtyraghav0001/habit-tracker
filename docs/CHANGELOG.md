@@ -301,3 +301,4 @@
 - 2026-10-24: Add JSON backup export command
 - 2026-10-24: Improve error message on malformed config file
 - 2026-10-24: Add completion percentage helper for monthly view
+- 2026-10-25: Refactor CLI argument parsing into subcommands

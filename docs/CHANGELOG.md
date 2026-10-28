@@ -306,3 +306,4 @@
 - 2026-10-28: Update README with troubleshooting section
 - 2026-10-28: Add tests for empty log file initialization
 - 2026-10-28: Optimize habit sorting by longest streak
+- 2026-10-28: Add tag color mapping for common categories

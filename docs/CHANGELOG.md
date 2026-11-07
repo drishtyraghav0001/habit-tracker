@@ -317,3 +317,4 @@
 - 2026-11-05: Improve CLI output alignment and colors
 - 2026-11-06: Add input validation for habit names
 - 2026-11-06: Update storage serialization for notes field
+- 2026-11-07: Add unit tests for date range helper

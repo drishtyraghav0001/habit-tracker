@@ -89,3 +89,4 @@
 - 2026-11-09: Add tests for CSV export formatting (Nov 09)
 - 2026-11-09: Update README with CLI examples and screenshots note (Nov 09)
 - 2026-11-09: Add simple reminder schedule metadata to model (Nov 09)
+- 2026-11-19: Fix streak reset when skipping two consecutive days (Nov 19)

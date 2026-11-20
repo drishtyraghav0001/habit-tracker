@@ -91,3 +91,4 @@
 - 2026-11-09: Add simple reminder schedule metadata to model (Nov 09)
 - 2026-11-19: Fix streak reset when skipping two consecutive days (Nov 19)
 - 2026-11-19: Extract date range utilities into separate module (Nov 19)
+- 2026-11-20: Add color palette presets for habit badges (Nov 20)

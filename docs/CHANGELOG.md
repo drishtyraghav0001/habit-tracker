@@ -345,3 +345,4 @@
 - 2026-11-23: Add unit tests for date range helper
 - 2026-11-24: Clean up duplicate habit check logic
 - 2026-11-24: Adjust dashboard grid spacing on narrow viewports
+- 2026-11-25: Add filter for active vs archived habits

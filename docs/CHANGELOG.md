@@ -95,3 +95,4 @@
 - 2026-11-23: Support editing habit title without losing history (Nov 23)
 - 2026-11-24: Add confirmation prompt before deleting a habit (Nov 24)
 - 2026-11-27: Optimize heatmap rendering for large log sets (Nov 27)
+- 2026-11-27: Document JSON schema format for exported backups (Nov 27)

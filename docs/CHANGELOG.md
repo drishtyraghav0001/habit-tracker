@@ -94,3 +94,4 @@
 - 2026-11-20: Add color palette presets for habit badges (Nov 20)
 - 2026-11-23: Support editing habit title without losing history (Nov 23)
 - 2026-11-24: Add confirmation prompt before deleting a habit (Nov 24)
+- 2026-11-27: Optimize heatmap rendering for large log sets (Nov 27)

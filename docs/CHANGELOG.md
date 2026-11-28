@@ -98,3 +98,4 @@
 - 2026-11-27: Document JSON schema format for exported backups (Nov 27)
 - 2026-11-28: Add tests for archive and restore flow (Nov 28)
 - 2026-11-28: Fix sorting tie-breaker when streaks are equal (Nov 28)
+- 2026-11-28: Polish progress bar transitions in dashboard (Nov 28)

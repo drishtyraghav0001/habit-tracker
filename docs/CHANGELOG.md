@@ -100,3 +100,4 @@
 - 2026-11-28: Fix sorting tie-breaker when streaks are equal (Nov 28)
 - 2026-11-28: Polish progress bar transitions in dashboard (Nov 28)
 - 2026-11-30: Add summary stats for best day of the week (Nov 30)
+- 2026-12-01: Initialize habit tracker project structure (Dec 01)

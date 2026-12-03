@@ -347,3 +347,4 @@
 - 2026-11-24: Adjust dashboard grid spacing on narrow viewports
 - 2026-11-25: Add filter for active vs archived habits
 - 2026-11-28: Support custom start of week setting
+- 2026-12-03: Fix edge case when logging yesterday's habit

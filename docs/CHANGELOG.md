@@ -352,3 +352,4 @@
 - 2026-12-05: Improve error message on malformed config file
 - 2026-12-05: Add completion percentage helper for monthly view
 - 2026-12-05: Refactor CLI argument parsing into subcommands
+- 2026-12-05: Add keyboard navigation hints in web dashboard

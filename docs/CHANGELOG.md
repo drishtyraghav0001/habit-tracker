@@ -353,3 +353,4 @@
 - 2026-12-05: Add completion percentage helper for monthly view
 - 2026-12-05: Refactor CLI argument parsing into subcommands
 - 2026-12-05: Add keyboard navigation hints in web dashboard
+- 2026-12-08: Update README with troubleshooting section

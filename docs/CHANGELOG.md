@@ -102,3 +102,4 @@
 - 2026-11-30: Add summary stats for best day of the week (Nov 30)
 - 2026-12-01: Initialize habit tracker project structure (Dec 01)
 - 2026-12-02: Add README with setup and usage notes (Dec 02)
+- 2026-12-11: Add Habit data model and validation helpers (Dec 11)

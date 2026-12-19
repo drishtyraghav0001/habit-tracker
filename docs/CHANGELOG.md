@@ -106,3 +106,4 @@
 - 2026-12-12: Implement JSON storage loader and saver (Dec 12)
 - 2026-12-13: Add CLI command to create new habits (Dec 13)
 - 2026-12-17: Add CLI command to log daily completions (Dec 17)
+- 2026-12-19: Implement current and longest streak calculation (Dec 19)

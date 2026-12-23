@@ -107,3 +107,4 @@
 - 2026-12-13: Add CLI command to create new habits (Dec 13)
 - 2026-12-17: Add CLI command to log daily completions (Dec 17)
 - 2026-12-19: Implement current and longest streak calculation (Dec 19)
+- 2026-12-23: Add weekly summary table formatter (Dec 23)

@@ -108,3 +108,4 @@
 - 2026-12-17: Add CLI command to log daily completions (Dec 17)
 - 2026-12-19: Implement current and longest streak calculation (Dec 19)
 - 2026-12-23: Add weekly summary table formatter (Dec 23)
+- 2026-12-23: Handle duplicate check-in for the same date (Dec 23)

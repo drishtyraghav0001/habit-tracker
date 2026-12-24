@@ -110,3 +110,4 @@
 - 2026-12-23: Add weekly summary table formatter (Dec 23)
 - 2026-12-23: Handle duplicate check-in for the same date (Dec 23)
 - 2026-12-24: Add unit tests for streak calculation (Dec 24)
+- 2026-12-24: Fix off-by-one bug when crossing month boundary (Dec 24)
